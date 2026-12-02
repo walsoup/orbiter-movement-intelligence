@@ -19,6 +19,8 @@ your browser's developer tools while a webcam session runs.
 > Its Vultr credential stays in server-only environment variables, never
 > the browser. The synthetic demonstration and offline coach need no key.
 
+![Demo: synthetic session tracks squats and arm raises, then scores a 91/100 report](docs/assets/demo.gif)
+
 ---
 
 ## Try it in 60 seconds (no camera, no downloads)
